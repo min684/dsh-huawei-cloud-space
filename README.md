@@ -30,7 +30,19 @@ DeepSeek Harness 插件：把华为云空间（华为云盘）接入 DSH，让�
 
 ## 安装
 
-### 方式一：从 Release 下载（推荐）
+npm 包：https://www.npmjs.com/package/dsh-huawei-cloud-space
+
+### 方式一：从 npm 安装（推荐）
+
+在 DSH Desktop 的 **插件**（Plugins）页面 → **添加插件**（Add plugin），填入包名：
+
+```
+dsh-huawei-cloud-space
+```
+
+或者在会话里让助手用 `plugin_manager` 的 `install_bundle`，`target` 填 `dsh-huawei-cloud-space`。
+
+### 方式二：从 Release 下载
 
 1. 打开 [Releases](https://github.com/min684/dsh-huawei-cloud-space/releases)，下载最新的 `dsh-huawei-cloud-space-<版本>.zip`
 2. 解压到一个你方便的位置（例如 `D:\DSH-Plugins\`）
@@ -39,7 +51,7 @@ DeepSeek Harness 插件：把华为云空间（华为云盘）接入 DSH，让�
 5. 在插件列表里启用/确认「华为云空间」这一行
 6. 新开一个会话，工具 `hwcloud_space` 就会出现
 
-### 方式二：克隆仓库本地安装
+### 方式三：克隆仓库本地安装
 
 ```bash
 git clone https://github.com/min684/dsh-huawei-cloud-space.git
@@ -51,7 +63,7 @@ git clone https://github.com/min684/dsh-huawei-cloud-space.git
 
 ### 发现与收录
 
-仓库带有 `dsh-plugin` 话题，DeepSeek Harness 的社区插件市场（如 1024 Store 等）会自动检索并收录；npm 上暂未发布包。
+仓库带有 `dsh-plugin` 话题，DeepSeek Harness 的社区插件市场（如 1024 Store 等）会自动检索并收录；npm 包已发布为 `dsh-huawei-cloud-space`。
 
 ## 使用
 
