@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Huawei Cloud Space",
+    "description": "Sign in to Huawei Cloud Space (Huawei Cloud Drive) through a browser window and manage files with the hwcloud_space tool: list folders, search by name, inspect, upload, download, create folders, move, rename, delete to the recycle bin, restore, and check storage usage. Login cookies are stored only in DSH credentials; the plugin never sees your Huawei password."
+  }
+}

@@ -1,0 +1,6 @@
+# dsh-huawei-cloud-space bundle layer.
+# 注册华为云空间工具插件；所有操作通过 hwcloud_space 工具完成。
+- insert:
+    - id: huawei-cloud-space
+      name: dsh-huawei-cloud-space
+      config: {}
