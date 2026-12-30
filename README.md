@@ -49,13 +49,9 @@ git clone https://github.com/min684/dsh-huawei-cloud-space.git
 
 也可以在有权限的会话里让助手用 `plugin_manager` 的 `install_bundle`，`target` 填插件所在目录的绝对路径。
 
-### 方式三：npm（如果已发布）
+### 发现与收录
 
-```
-plugin_manager install_bundle target="dsh-huawei-cloud-space"
-```
-
-或在 **插件** 页面添加时填 `dsh-huawei-cloud-space`。
+仓库带有 `dsh-plugin` 话题，DeepSeek Harness 的社区插件市场（如 1024 Store 等）会自动检索并收录；npm 上暂未发布包。
 
 ## 使用
 
